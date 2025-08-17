@@ -1,0 +1,23 @@
+
+
+.buttonContainer{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+.button{
+  margin: 5px;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  border: 1px solid black;
+  font-family: 'Libertinus Sans', sans-serif;
+  font-weight: 700;
+}
+
+.button:hover{
+  color: red;
+  transform: scale(1.1);
+}
